@@ -21,7 +21,7 @@ st.caption("IS 794 Deep Learning — Group 7 | Wilayah Tangerang Raya")
 
 # Sidebar konfigurasi
 st.sidebar.header("Pengaturan Model")
-default_model_path = os.path.join(os.path.dirname(__file__), "best_yolo11n_road_final.pt")
+default_model_path = os.path.join(os.path.dirname(__file__), "selected_model.pt")
 model_path = st.sidebar.text_input("Path Model (.pt)", value=default_model_path)
 conf_threshold = st.sidebar.slider("Confidence Threshold", min_value=0.10, max_value=0.90, value=0.25, step=0.05)
 frame_skip = st.sidebar.slider(
