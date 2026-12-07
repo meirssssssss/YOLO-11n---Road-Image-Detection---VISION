@@ -1,6 +1,8 @@
 streamlit
 ultralytics==8.4.230
-pillow
+opencv-python
 numpy
 pandas
-matplotlib
+Pillow
+torch
+torchvision
