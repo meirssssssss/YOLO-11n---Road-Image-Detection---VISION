@@ -1,0 +1,18 @@
+{
+  "name": "E4_final_iou0.5_ttaFalse",
+  "weights": "/content/drive/MyDrive/Deep Learning/YOLO11n_Final_runs/20261207_185215_047560/E4_final/weights/best_ap50.pt",
+  "config": {},
+  "precision": 0.6538629297816054,
+  "recall": 0.5653628970690788,
+  "map50": 0.5995827460215591,
+  "map5095": 0.38979712138997125,
+  "iou": 0.5,
+  "augment": false,
+  "source": "E4_final",
+  "speed": {
+    "preprocess": 3.2863211166613837,
+    "inference": 8.221134783336007,
+    "loss": 0.00181096666741117,
+    "postprocess": 3.5266127666697384
+  }
+}
